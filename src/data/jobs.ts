@@ -7,8 +7,8 @@ export const jobs: JobType[] = [
 		name: 'Quantum Lending Solutions',
 		url: 'https://www.quantumlends.com/',
 		role: {
-			en: 'Front-end Engineer',
-			'pt-br': 'Desenvolvedor Front-end',
+			en: 'Senior Front-end Engineer',
+			'pt-br': 'Desenvolvedor Front-end Sênior',
 		},
 		when: {
 			from: '2024-07',

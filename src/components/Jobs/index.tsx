@@ -77,9 +77,9 @@ function Jobs({ jobs }: JobsProps) {
 								{job.name}
 							</a>
 
-							<p className="text-1 my-0.5rem_0.75rem] font-normal">
+							<span className="block text-2 mt-1 mb-3 font-bold text-neutral-50">
 								{job.role.en}
-							</p>
+							</span>
 
 							<ul className="flex list-inside list-disc flex-col gap-2 font-light">
 								{job.activities.map((activity) => {
