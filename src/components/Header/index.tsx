@@ -38,7 +38,7 @@ function Header() {
 	}, []);
 
 	const profileImageClassName =
-		'hidden lg:block relative top-0 right-0 mx-auto -mt-4 md:mt-4 max-w-[10.88794rem] md:max-w-[18rem] lg:absolute lg:mt-0 lg:max-w-80.5 lg:right-0 lg:z-5 xl:max-w-111.25 transition-[filter] grayscale hover:grayscale-0';
+		'relative top-0 right-0 mx-auto -mt-4 md:mt-4 max-w-[10.88794rem] md:max-w-[18rem] lg:absolute lg:mt-0 lg:max-w-80.5 lg:right-0 lg:z-5 xl:max-w-111.25 transition-[filter] grayscale hover:grayscale-0';
 
 	return (
 		<>
