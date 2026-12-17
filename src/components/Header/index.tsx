@@ -38,14 +38,14 @@ function Header() {
 	}, []);
 
 	const profileImageClassName =
-		'relative top-0 lg:top-20 right-0 mx-auto -mt-4 md:mt-4 max-w-[10.88794rem] md:max-w-[18rem] lg:absolute lg:mt-0 lg:max-w-80.5 lg:right-0 lg:z-5 xl:max-w-111.25 grayscale transition-all duration-500 ease-in-out hover:grayscale-0';
+		'hidden lg:block relative top-0 right-0 mx-auto -mt-4 md:mt-4 max-w-[10.88794rem] md:max-w-[18rem] lg:absolute lg:mt-0 lg:max-w-80.5 lg:right-0 lg:z-5 xl:max-w-111.25 transition-[filter] grayscale hover:grayscale-0';
 
 	return (
 		<>
 			<header
 				id="header"
 				ref={element}
-				className={`before:content[''] before:md:none after:md:none bg-bg sticky top-0 left-0 z-10 leading-none text-white transition-all duration-300 before:absolute before:top-[35%] before:-left-full before:z-auto before:hidden before:h-32.25 before:w-132.5 before:transition-all lg:mb-[5.62rem] lg:overflow-x-visible xl:mb-32 before:lg:top-[185%] before:lg:left-[-5%] before:lg:block ${isSticky ? 'shadow-[0_4px_16px_hsl(0_0_0_/_0.5)]' : 'before:bg-[url(/src/assets/pattern-rings.svg)]'}`}
+				className={`before:content[''] before:md:none after:md:none bg-bg sticky top-0 left-0 z-10 leading-none text-white transition-all duration-300 before:absolute before:top-[35%] before:-left-full before:z-auto before:hidden before:h-32.25 before:w-132.5 before:transition-all lg:mb-[5.62rem] lg:overflow-x-visible xl:mb-32 before:lg:top-[185%] before:lg:left-[-5%] before:lg:block ${isSticky ? 'shadow-[0_4px_16px_hsl(0_0_0/0.5)]' : 'before:bg-[url(/src/assets/pattern-rings.svg)]'}`}
 			>
 				<Container align="mobileCenter">
 					<div
@@ -83,9 +83,9 @@ function Header() {
 								src={profileDesktop.src}
 								width={profileDesktop.width}
 								height={profileDesktop.height}
-								initial={{ opacity: 0, y: -50 }}
-								animate={{ opacity: 1, y: 0 }}
-								exit={{ opacity: 0, y: -50 }}
+								initial={{ opacity: 0, y: 0 }}
+								animate={{ opacity: 1, y: 80 }}
+								exit={{ opacity: 0, y: 0 }}
 							/>
 						)}
 					</AnimatePresence>
